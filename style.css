@@ -17,3 +17,10 @@ table.t{border-collapse:collapse;width:100%}table.t td{padding:7px 4px;border-bo
 form label{display:block;font-weight:600;margin:12px 0 4px}form input,form select,form textarea{width:100%;padding:10px;border:1px solid #ccc;border-radius:10px;font-size:1rem}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:600px){.row{grid-template-columns:1fr}}.note{font-size:.85rem;color:#555}
 footer{text-align:center;font-size:.85rem;color:#666;padding:28px 18px}footer a{margin:0 8px}.empty{display:none;padding:30px;text-align:center;color:#666}
+.caption{font-size:.8rem;color:#555;margin:8px 0 0;line-height:1.35}.card .caption{padding:0 14px 12px;margin:0}
+.photo-wrap{position:relative}.photo-wrap .more{position:absolute;right:8px;bottom:8px;background:#0b3d33d9;color:#fff;border-radius:999px;padding:5px 10px;font-size:.72rem;font-weight:700}
+.gallery .main{width:100%;border-radius:16px;aspect-ratio:1/1;object-fit:cover;background:#f3efe7;display:block}
+.thumbs{display:none;gap:8px;flex-wrap:wrap;margin:10px 0 0}.thumbs.show{display:flex}
+.thumbs button{padding:0;border:2px solid transparent;border-radius:10px;background:none;cursor:pointer;width:72px;height:72px;overflow:hidden}
+.thumbs button.on,.thumbs button:focus{border-color:#0b5d4b}.thumbs img{width:72px;height:72px;object-fit:cover;display:block}
+.more-btn{margin:10px 0 0;padding:8px 14px;font-size:.85rem}
