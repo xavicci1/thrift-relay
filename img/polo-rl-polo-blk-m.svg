@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-label="Illustration of a black polo shirt, not a photo of the actual item">
+<rect width="240" height="300" rx="14" fill="#f3efe7"/>
+<g transform="translate(0,18)"><path d="M60 40 L95 25 Q120 40 145 25 L180 40 L205 85 L178 98 L170 80 L170 200 L70 200 L70 80 L62 98 L35 85 Z" fill="#1f1f1f" stroke="none" stroke-width="2"/></g>
+<text x="120" y="252" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#222">Polo Ralph Lauren · Men's M</text>
+<text x="120" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#444">New (unworn)</text>
+<text x="120" y="292" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" letter-spacing=".5" fill="#8a5a00">ILLUSTRATION · NOT A PHOTO OF THE ITEM</text>
+</svg>
